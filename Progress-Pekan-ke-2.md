@@ -8,7 +8,7 @@ Untuk halaman registrasi juga terdapat  2 kolom masukan yang digunakan untuk mem
 
 ![Halama Registrasi](https://github.com/izals11/project/blob/main/wiki_images/register.png)
 
-Sedangan untuk halaman forgot 1  kolom masukan yang digunakan untuk memasukkan email dan terdapat 3 button. Yang pertama button dengan label create account, button ketika diklik akan mengarahkan kita ke halaman registrasi, yang kedua button dengan label forgot, button ini akan mengarahkan kita ke halaman forgot dan yang ke tiga button send. Adapun tampilan halaman forgot sebagai berikut.
+Sedangkan untuk halaman forgot 1  kolom masukan yang digunakan untuk memasukkan email dan terdapat 3 button. Yang pertama button dengan label create account, button ketika diklik akan mengarahkan kita ke halaman registrasi, yang kedua button dengan label forgot, button ini akan mengarahkan kita ke halaman forgot dan yang ke tiga button send. Adapun tampilan halaman forgot sebagai berikut.
 
 ![Halaman Forgot](https://github.com/izals11/project/blob/main/wiki_images/forgot.png)
 
